@@ -1,0 +1,13 @@
+request_id,matter_ref,provider,record_type,date_sent,expected_turnaround_days,status,contact_name
+REQ-001,MATTER-A,Riverside Orthopedics (synthetic),Medical records,2026-10-01,14,open,Records Dept
+REQ-002,MATTER-A,Bayview Imaging Center (synthetic),Radiology images,2026-10-20,10,open,Imaging Records
+REQ-003,MATTER-B,Harbor Urgent Care (synthetic),Medical records,2026-11-05,14,open,Front Desk
+REQ-004,MATTER-B,Harbor Urgent Care (synthetic),Billing statement,2026-10-10,14,received,Billing Office
+REQ-005,MATTER-C,Lakeside Physical Therapy (synthetic),Treatment notes,2026-09-25,21,open,Records Dept
+REQ-006,MATTER-C,Summit Pharmacy (synthetic),Prescription history,2026-11-18,7,open,Pharmacy Manager
+REQ-007,MATTER-D,Metro EMS (synthetic),Ambulance report,2026-10-28,14,open,Records Unit
+REQ-008,MATTER-D,Coastal Neurology (synthetic),Medical records,2026-11-10,14,open,Records Dept
+REQ-009,MATTER-E,Eastside Hospital (synthetic),Hospital billing,2026-10-05,30,open,Billing Records
+REQ-010,MATTER-E,Eastside Hospital (synthetic),Discharge summary,2026-11-20,14,open,Medical Records
+REQ-011,MATTER-F,Pine Chiropractic (synthetic),Treatment notes,2026-10-12,14,escalated,Office Manager
+REQ-012,MATTER-F,Valley Radiology (synthetic),Radiology report,2026-11-25,10,open,Records Dept
